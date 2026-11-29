@@ -27,6 +27,10 @@ $configuration
     ->addPathsToExclude([
         $rootPath.'/Tests/CGL',
     ])
+    // Only referenced behind a class_exists() check for TYPO3 v12, v14 removed it
+    ->ignoreUnknownClasses(['TYPO3\\CMS\\Fluid\\View\\StandaloneView'])
+    // Provides the Fluid view classes the preview renderer instantiates by class name
+    ->ignoreErrorsOnPackage('typo3/cms-fluid', [ErrorType::UNUSED_DEPENDENCY])
     // Optional dependency: only a "suggest", guarded in Configuration/Services.php.
     ->ignoreErrorsOnPackage('hn/typo3-mcp-server', [ErrorType::DEV_DEPENDENCY_IN_PROD])
 ;
