@@ -39,7 +39,7 @@ class FilesViewHelper extends AbstractViewHelper
     {
         $path = GeneralUtility::getFileAbsFileName($this->arguments['path']);
         if (!is_dir($path)) {
-            throw new InvalidArgumentException('The provided path is not a valid directory: '.$path, 4247501749);
+            throw new InvalidArgumentException('The provided path is not a valid directory: '.$path, 1764700002);
         }
 
         return FileListUtility::listFiles($path, (string) ($this->arguments['exclude'] ?? ''));

@@ -35,7 +35,7 @@ class ContrastColorViewHelper extends AbstractViewHelper
     {
         $hexColor = ltrim((string) $this->arguments['color'], '#');
         if (6 !== strlen($hexColor)) {
-            throw new InvalidArgumentException('Invalid HEX color code: '.$this->arguments['color'], 4518636088);
+            throw new InvalidArgumentException('Invalid HEX color code: '.$this->arguments['color'], 1764700001);
         }
 
         $r = hexdec(substr($hexColor, 0, 2));
