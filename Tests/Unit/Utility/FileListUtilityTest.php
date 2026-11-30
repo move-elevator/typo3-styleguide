@@ -29,7 +29,7 @@ final class FileListUtilityTest extends TestCase
 
     public function testListFilesReturnsAllFilesWithoutExcludePatterns(): void
     {
-        $this->assertSame(
+        self::assertSame(
             ['README.md', 'icon-home.svg', 'icon-user-alt.svg', 'icon-user.svg', 'legacy-star.svg', 'sprite.json'],
             FileListUtility::listFiles(self::FIXTURE_DIR),
         );
@@ -37,7 +37,7 @@ final class FileListUtilityTest extends TestCase
 
     public function testListFilesSkipsSubdirectories(): void
     {
-        $this->assertNotContains('subdir', FileListUtility::listFiles(self::FIXTURE_DIR));
+        self::assertNotContains('subdir', FileListUtility::listFiles(self::FIXTURE_DIR));
     }
 
     /**
@@ -46,7 +46,7 @@ final class FileListUtilityTest extends TestCase
     #[DataProvider('excludePatternProvider')]
     public function testListFilesSkipsMatchingFiles(string $excludePatterns, array $expected): void
     {
-        $this->assertSame($expected, FileListUtility::listFiles(self::FIXTURE_DIR, $excludePatterns));
+        self::assertSame($expected, FileListUtility::listFiles(self::FIXTURE_DIR, $excludePatterns));
     }
 
     /**
@@ -98,16 +98,16 @@ final class FileListUtilityTest extends TestCase
 
     public function testListFilesReturnsEmptyArrayForNonExistentDirectory(): void
     {
-        $this->assertSame([], FileListUtility::listFiles(self::FIXTURE_DIR.'/does-not-exist'));
+        self::assertSame([], FileListUtility::listFiles(self::FIXTURE_DIR.'/does-not-exist'));
     }
 
     public function testListFilesReturnsEmptyArrayForEmptyPath(): void
     {
-        $this->assertSame([], FileListUtility::listFiles(''));
+        self::assertSame([], FileListUtility::listFiles(''));
     }
 
     public function testListFilesReturnsEmptyArrayForFilePath(): void
     {
-        $this->assertSame([], FileListUtility::listFiles(self::FIXTURE_DIR.'/README.md'));
+        self::assertSame([], FileListUtility::listFiles(self::FIXTURE_DIR.'/README.md'));
     }
 }
