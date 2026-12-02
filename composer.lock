@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "ef9f9b9edd25610eaf385f33547d38ec",
+    "content-hash": "d3055a19c99a50701b72cd6870b87e3c",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -2078,7 +2078,8 @@
             "support": {
                 "source": "https://github.com/php-fig/log/tree/3.0.2"
             },
-            "time": "2024-09-11T13:17:53+00:00"
+            "time": "2024-09-11T13:17:53+00:00",
+            "published-time": "2024-09-11T13:21:14+00:00"
         },
         {
             "name": "ralouphie/getallheaders",
@@ -6702,16 +6703,16 @@
         },
         {
             "name": "hn/typo3-mcp-server",
-            "version": "v0.7.0",
+            "version": "v0.8.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hauptsacheNet/typo3-mcp-server.git",
-                "reference": "68b4d8ab781a5ced259a296e7db82be0ef092601"
+                "reference": "c610fba98d25dca3d0e9d6ba91c81dd3c0ec6124"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hauptsacheNet/typo3-mcp-server/zipball/68b4d8ab781a5ced259a296e7db82be0ef092601",
-                "reference": "68b4d8ab781a5ced259a296e7db82be0ef092601",
+                "url": "https://api.github.com/repos/hauptsacheNet/typo3-mcp-server/zipball/c610fba98d25dca3d0e9d6ba91c81dd3c0ec6124",
+                "reference": "c610fba98d25dca3d0e9d6ba91c81dd3c0ec6124",
                 "shasum": ""
             },
             "require": {
@@ -6724,6 +6725,7 @@
             "require-dev": {
                 "b13/container": "^4.0",
                 "brianium/paratest": "^7.4",
+                "friendsoftypo3/headless": "^4.8 || ^5.0@rc",
                 "georgringer/news": "^14.0",
                 "typo3/cms-install": "^13.4 || ^14.3",
                 "typo3/testing-framework": "^8.2 || ^9.2"
@@ -6753,9 +6755,10 @@
             "homepage": "https://github.com/hauptsacheNet/typo3-mcp-server",
             "support": {
                 "issues": "https://github.com/hauptsacheNet/typo3-mcp-server/issues",
-                "source": "https://github.com/hauptsacheNet/typo3-mcp-server/tree/v0.7.0"
+                "source": "https://github.com/hauptsacheNet/typo3-mcp-server/tree/v0.8.0"
             },
-            "time": "2026-10-28T16:22:18+00:00"
+            "time": "2026-12-01T10:30:45+00:00",
+            "published-time": "2026-12-01T12:22:29+00:00"
         },
         {
             "name": "logiscape/mcp-sdk-php",
@@ -6800,7 +6803,8 @@
                 "issues": "https://github.com/logiscape/mcp-sdk-php/issues",
                 "source": "https://github.com/logiscape/mcp-sdk-php/tree/v2.0.1"
             },
-            "time": "2026-08-18T20:23:27+00:00"
+            "time": "2026-08-18T20:23:27+00:00",
+            "published-time": "2026-08-18T20:34:24+00:00"
         },
         {
             "name": "myclabs/deep-copy",
@@ -10073,7 +10077,8 @@
                     "type": "membership"
                 }
             ],
-            "time": "2026-08-11T07:21:33+00:00"
+            "time": "2026-08-11T07:21:33+00:00",
+            "published-time": "2026-08-11T07:32:11+00:00"
         }
     ],
     "aliases": [],
