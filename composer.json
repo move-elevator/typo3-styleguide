@@ -1,6 +1,6 @@
 {
 	"name": "move-elevator/typo3-styleguide",
-	"description": "This extension provides several tools for a TYPO3 styleguide.",
+	"description": "Styleguide - This extension provides several tools for a TYPO3 styleguide.",
 	"license": [
 		"GPL-2.0-or-later"
 	],
